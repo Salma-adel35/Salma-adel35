@@ -72,12 +72,6 @@ AI-powered assistant for understanding and interacting with blockchain smart con
 - Computer Vision
 - Robotics
 
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Salma-adel35&show_icons=true&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Salma-adel35&layout=compact&hide_border=true)
-
 ## Contact
 
 LinkedIn: https://www.linkedin.com/in/salma-adel-7645922a3
