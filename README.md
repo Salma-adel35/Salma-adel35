@@ -1,79 +1,48 @@
 # Salma Adel
 
-AI & Machine Learning Engineer with a strong interest in building intelligent systems using Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, and Large Language Models (LLMs).
+AI Engineer at Code Wave Agency and third-year Computer & Control Engineering student at Suez Canal University, Egypt. I build RAG and LLM applications, NLP pipelines and computer vision models.
 
-Currently working as an AI Engineer at Code Wave Agency while pursuing a Bachelor's degree in Computer Engineering at Suez Canal University, Egypt.
+I am also Vice Head of the AI Committee at IEEE SCU, where I have trained 70+ students in AI and machine learning.
 
-## About
+## Featured projects
 
-I enjoy developing AI-powered applications that solve real-world problems. My experience includes machine learning model development, deep learning, LLM applications, Retrieval-Augmented Generation (RAG), robotics, and full-stack AI solutions.
+### [Smart Contract AI Assistant](https://github.com/Salma-adel35/smart-contract-assistant)
+Upload PDF or DOCX contracts, ask questions in Arabic or English, and get answers with the source passages. A second LLM can score each answer from 0 to 100.
+`LangChain` `FAISS` `Sentence Transformers` `Groq` `Streamlit`
 
-## Technical Skills
+### [EmpathyAI](https://github.com/Salma-adel35/EmpathyAI)
+A supportive chat assistant that detects emotion and intent, remembers the conversation, retrieves relevant guidance, and checks every reply for safety. Built with [@basmlatalal](https://github.com/basmlatalal).
+`PyTorch` `BERT` `DistilBERT` `FAISS` `Gemini` `Flask` `Streamlit`
 
-**Languages**
+### [SkinSight](https://github.com/Eng-Moaz/SkinSight) (team project)
+Classifies skin lesion photos into seven types with an ensemble of three networks. It reached 0.96 AUC and 75% balanced accuracy on 1,494 test images. I worked on the training notebooks and the ONNX inference script.
+`PyTorch` `ONNX Runtime` `FastAPI` `Docker`
 
-- Python
-- C++
-- SQL
-- JavaScript
+### [COVID-19 Chest X-ray Classification](https://github.com/Salma-adel35/Covid19-CV-Model)
+Fine-tuned InceptionV3 that sorts X-rays into four classes: COVID-19, viral pneumonia, lung opacity and normal. About 94% validation accuracy on 4,235 images.
+`TensorFlow` `Keras` `scikit-learn`
 
-**Machine Learning & AI**
+### [Warehouse ROS 2](https://github.com/Salma-adel35/warehouse-ros2)
+Simulation of three robots that pick up and deliver packages by priority, using ROS 2 topics, services and actions.
+`ROS 2` `Python`
 
-- TensorFlow
-- PyTorch
-- Scikit-learn
-- OpenCV
-- Hugging Face Transformers
-- LangChain
-- FAISS
-- Sentence Transformers
+## Skills
 
-**Backend & Web**
+| Area | Tools |
+| --- | --- |
+| Languages | Python, C++, SQL, JavaScript |
+| LLMs and NLP | LangChain, Hugging Face Transformers, Sentence Transformers, FAISS, Ollama |
+| ML and vision | PyTorch, TensorFlow, scikit-learn, OpenCV |
+| Backend and apps | Flask, FastAPI, Streamlit |
+| Robotics and tools | ROS 2, Linux, Git, Jupyter, Google Colab |
 
-- Flask
-- FastAPI
-- HTML
-- CSS
-- Bootstrap
+## Training
 
-**Tools**
-
-- Git
-- GitHub
-- Linux
-- ROS2
-- Jupyter Notebook
-- Google Colab
-- VS Code
-
-## Featured Projects
-
-### EmpathyAI
-An intelligent emotional support assistant powered by emotion detection, intent classification, Retrieval-Augmented Generation (RAG), and Large Language Models.
-
-### COVID-19 Chest X-ray Classification
-Deep learning model for classifying chest X-ray images into COVID-19, Pneumonia, and Normal categories.
-
-### Warehouse ROS2
-Autonomous warehouse robot simulation built with ROS2 using nodes, topics, services, and task scheduling.
-
-### Smart Contract Assistant
-AI-powered assistant for understanding and interacting with blockchain smart contracts.
-
-## Areas of Interest
-
-- Artificial Intelligence
-- Machine Learning
-- Deep Learning
-- Natural Language Processing
-- Generative AI
-- Large Language Models
-- Agentic AI
-- Computer Vision
-- Robotics
+- Generative AI, ITI
+- Machine Learning and NLP, NTI
+- NVIDIA Deep Learning Institute certifications
+- CS50x
 
 ## Contact
 
-LinkedIn: https://www.linkedin.com/in/salma-adel-7645922a3
-
-GitHub: https://github.com/Salma-adel35
+[LinkedIn](https://www.linkedin.com/in/salma-adel-7645922a3)
